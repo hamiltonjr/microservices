@@ -1,0 +1,9 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+*.iml
+.idea/
+

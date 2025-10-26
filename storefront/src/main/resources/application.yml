@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: storefront
+
+server:
+  servlet:
+    context-path: /
+
+warehouse:
+  base-path: http://localhost:8080/warehouse
